@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environments (assuming you might use venv or env)
+venv/
+env/
+.env
+
+# Mac system files (since you are on macOS)
+.DS_Store
+
+# IDE settings (Optional, but good practice)
+.vscode/
+.idea/
