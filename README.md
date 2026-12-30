@@ -35,4 +35,18 @@ This project features a fully autonomous AI agent designed to explore and map un
    ```
 
 ## Performance Metrics
-The agent consistently achieves **>93% Map Coverage** and **>94% Map Accuracy** while maintaining strict time and step penalties across randomly generated environments, proving the robustness of the implemented sensor fusion and pathfinding strategies.
+Average of 20 runs on each of the 8 included maps, with noisy sensor data:
+
+| Map | Steps | Accuracy | Coverage |
+|---|---|---|---|
+| world1 | 378 | 95.5% | 95.9% |
+| world2 | 345 | 96.3% | 96.9% |
+| world3 | 325 | 97.1% | 98.1% |
+| world4 | 319 | 97.4% | 98.2% |
+| world5 | 340 | 96.2% | 97.2% |
+| world6 | 323 | 97.0% | 97.8% |
+| world7 | 386 | 93.9% | 94.5% |
+| world8 | 382 | 94.0% | 94.4% |
+| **Average** | **350** | **95.9%** | **96.6%** |
+
+![Real map and the map built by the agent](photos/world1_result.png)

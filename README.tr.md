@@ -35,4 +35,18 @@ Bu proje, gürültülü sensör verilerini kullanarak bilinmeyen 2B ızgara (gri
    ```
 
 ## Performans Metrikleri
-Geliştirilen otonom ajan, rastgele oluşturulan çevrelerde ve karmaşık labirentlerde sürekli olarak **%93'ün üzerinde Harita Kapsamı** ve **%94'ün üzerinde Harita Doğruluğu** elde ederken, sıkı adım ve zaman kısıtlamalarına uymayı başararak uygulanan sensör füzyonu ve yol planlama stratejilerinin sağlamlığını kanıtlamaktadır.
+Projedeki 8 haritanın her birinde 20 denemenin ortalaması (gürültülü sensör verisiyle):
+
+| Harita | Adım | Doğruluk | Kapsama |
+|---|---|---|---|
+| world1 | 378 | 95.5% | 95.9% |
+| world2 | 345 | 96.3% | 96.9% |
+| world3 | 325 | 97.1% | 98.1% |
+| world4 | 319 | 97.4% | 98.2% |
+| world5 | 340 | 96.2% | 97.2% |
+| world6 | 323 | 97.0% | 97.8% |
+| world7 | 386 | 93.9% | 94.5% |
+| world8 | 382 | 94.0% | 94.4% |
+| **Ortalama** | **350** | **95.9%** | **96.6%** |
+
+![Gerçek harita ve ajanın çıkardığı harita](photos/world1_result.png)
